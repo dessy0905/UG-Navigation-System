@@ -89,18 +89,11 @@ The system includes 24 key campus locations:
 
 ### Running the Application
 
-1. **Clone or download the project**
-   ```bash
-   git clone [repository-url]
-   cd UG-campus-Algorithm--Group-5-
-   ```
-
-2. **Compile the Java files**
+1. **Compile the Java files**
    ```bash
    javac -d bin src/*.java
    ```
-
-3. **Run the application**
+2. **Run the application**
    ```bash
    java -cp bin App
    ```
@@ -177,6 +170,6 @@ For questions or support, please contact the development team or course instruct
 
 ---
 
-**Developed by Group 5 - University of Ghana Algorithm Course**
+**Developed by DevSquad - University of Ghana Algorithm Course**
 
 

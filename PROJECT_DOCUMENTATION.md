@@ -270,5 +270,5 @@ This project stands as a testament to advanced computer science education and pr
 
 ---
 
-**Developed by Group 5 - University of Ghana Algorithm Course**
+**Developed by DevSquad - University of Ghana Algorithm Course**
 **Project Status: Complete and Production-Ready** 

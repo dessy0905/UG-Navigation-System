@@ -101,8 +101,8 @@ public class Graph {
             Nodes currentNode = closestReachableUnvisited(shortestPath);
             
             if (currentNode == null) {
-                System.out.println("There isn't a path between " + start.name + " and " + end.name + "it is the same place.");
-                return "There isn't a path between " + start.name + " and " + end.name + "it is the same place.";
+                System.out.println("There isn't a path between " + start.name + " and " + end.name + " - no route available.");
+                return "There isn't a path between " + start.name + " and " + end.name + " - no route available.";
             }
 
             if (currentNode == end) {
