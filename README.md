@@ -1,8 +1,8 @@
-# UG Navigate: Optimal Routing Solution for University of Ghana Campus
+# UG Navigation System: Optimal Campus Route Finder
 
 ## Project Overview
 
-UG Navigate is a comprehensive Java application designed to help users find optimal routes between locations on the University of Ghana campus. The system considers multiple factors including shortest distance, optimal arrival time, and traffic conditions to provide the best navigation experience.
+UG Navigation System is a comprehensive Java application designed to help users find optimal routes between locations on the University of Ghana campus. The system implements multiple pathfinding algorithms and provides an intuitive GUI for seamless navigation experience.
 
 ## Features
 
@@ -120,33 +120,32 @@ The system includes 24 key campus locations:
 ## Project Structure
 
 ```
-UG-campus-Algorithm--Group-5-/
+UG-Navigation-System/
 ├── src/
 │   ├── App.java                 # Main application entry point
-│   ├── AppFrame.java            # GUI implementation
+│   ├── AppFrame.java            # GUI implementation (cleaned up)
 │   ├── Graph.java               # Graph data structure and algorithms
 │   ├── Nodes.java               # Node representation
 │   ├── Edge.java                # Edge representation
-│   ├── VogelAlgo.java           # Vogel approximation method
-│   ├── CriticalPath.java        # Critical path analysis
 │   ├── FloydWarshall.java       # Floyd-Warshall algorithm
 │   ├── AStarSearch.java         # A* search algorithm
 │   ├── SortingAlgorithms.java   # Quick sort and merge sort
-│   ├── SearchAlgorithms.java    # Binary and linear search
 │   └── RouteOptimizer.java      # Route optimization with multiple algorithms
-├── bin/                         # Compiled class files
+├── .gitignore                   # Git ignore file
+├── PROJECT_DOCUMENTATION.md    # Detailed technical documentation
 └── README.md                    # This file
 ```
 
 ## Technical Implementation
 
 ### Data Structures
-- **Graph**: Adjacency list representation with weighted edges
+- **Graph**: Adjacency list representation with weighted edges (undirected for bidirectional paths)
 - **Priority Queue**: For efficient algorithm implementations
 - **Hash Maps**: For fast node and edge lookups
 - **Linked Lists**: For edge storage and path tracking
 
 ### Performance Optimizations
+- **Cleaned Codebase**: Reduced from ~1400 to ~200 lines by removing unused files
 - **Memoization**: Caching calculated routes for faster retrieval
 - **Early Termination**: Stop calculations when optimal path is found
 - **Efficient Data Structures**: Optimized for campus-scale navigation
